@@ -1,0 +1,6 @@
+EmployeeID,EmployeeName,Region,SalesTarget,ActualSales,BonusEligibility
+201,John Doe,North,1500,2500,Yes
+202,Jane Smith,South,2000,1800,No
+203,Michael Tan,East,1800,1900,Yes
+204,Samuel Green,West,2500,2600,Yes
+205,Alice Brown,North,3000,2700,No
