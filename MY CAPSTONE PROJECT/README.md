@@ -32,6 +32,17 @@ It includes raw datasets, SQL queries, Excel analyses, interactive Power BI dash
    - Open the `.pbix` report in Power BI Desktop for interactive exploration.  
    - Use PDF exports to view dashboards without Power BI.  
 
+## Tools used
+Microsoft Excel
+Power Bi
+SQL
+
+## Skills Demonstrated
+Data cleaning and transformation
+Data modelling
+Query writing and optimization
+Data visualisation and storytelling using AI tool
+Report building and presentation
 
 ---
 
@@ -43,4 +54,8 @@ It includes raw datasets, SQL queries, Excel analyses, interactive Power BI dash
 ---
 
 ## License
-(Optional: Add a license if you want to share the project publicly)
+This project is licensed under the MIT License.
+
+---
+*Created as part of my Data Analysis Bootcamp capstone project.
+
